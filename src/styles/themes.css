@@ -1,0 +1,103 @@
+:root {
+  /* Theme 1 - Minimal */
+  --theme1-bg-primary: #ffffff;
+  --theme1-bg-secondary: #f9fafb;
+  --theme1-text-primary: #1f2937;
+  --theme1-text-secondary: #6b7280;
+  --theme1-accent: #3b82f6;
+  --theme1-border: #e5e7eb;
+  --theme1-font-family: 'Inter', sans-serif;
+
+  /* Theme 2 - Dark Pro */
+  --theme2-bg-primary: #111827;
+  --theme2-bg-secondary: #1f2937;
+  --theme2-text-primary: #f9fafb;
+  --theme2-text-secondary: #d1d5db;
+  --theme2-accent: #10b981;
+  --theme2-border: #374151;
+  --theme2-font-family: 'Merriweather', serif;
+
+  /* Theme 3 - Colorful */
+  --theme3-bg-primary: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  --theme3-bg-secondary: #ffffff;
+  --theme3-text-primary: #2d3748;
+  --theme3-text-secondary: #4a5568;
+  --theme3-accent: #ff6b6b;
+  --theme3-border: rgba(0, 0, 0, 0.1);
+  --theme3-font-family: 'Pacifico', cursive;
+}
+
+/* Common theme transition */
+.theme-transition {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Theme-specific body classes */
+body.theme1 {
+  background: var(--theme1-bg-primary);
+  color: var(--theme1-text-primary);
+  font-family: var(--theme1-font-family);
+}
+
+body.theme2 {
+  background: var(--theme2-bg-primary);
+  color: var(--theme2-text-primary);
+  font-family: var(--theme2-font-family);
+}
+
+body.theme3 {
+  background: var(--theme3-bg-primary);
+  color: var(--theme3-text-primary);
+  font-family: var(--theme3-font-family);
+}
+
+/* Animation keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes bounce {
+  0%, 20%, 53%, 80%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  40%, 43% {
+    transform: translate3d(0, -8px, 0);
+  }
+  70% {
+    transform: translate3d(0, -4px, 0);
+  }
+  90% {
+    transform: translate3d(0, -2px, 0);
+  }
+}
+
+/* Utility animations */
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.slide-in-right {
+  animation: slideInRight 0.6s ease-out;
+}
+
+.bounce-animation {
+  animation: bounce 2s infinite;
+}

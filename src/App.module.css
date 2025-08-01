@@ -1,0 +1,15 @@
+.app {
+  min-height: 100vh;
+}
+
+.appContent {
+  padding-top: 80px;
+  min-height: calc(100vh - 80px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .appContent {
+    padding-top: 120px;
+  }
+}

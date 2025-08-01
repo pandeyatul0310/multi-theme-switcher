@@ -1,0 +1,81 @@
+.navigation {
+  display: flex;
+  gap: 30px;
+}
+
+.navLink {
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.navLink:focus {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* Theme 1 - Minimal */
+.theme1 .navLink {
+  color: #4b5563;
+  font-family: 'Inter', sans-serif;
+}
+
+.theme1 .navLink:hover,
+.theme1 .navLink.active {
+  background: #f3f4f6;
+  color: #1f2937;
+}
+
+/* Theme 2 - Dark Pro */
+.theme2 .navLink {
+  color: #d1d5db;
+  font-family: 'Merriweather', serif;
+}
+
+.theme2 .navLink:hover,
+.theme2 .navLink.active {
+  background: #374151;
+  color: #f9fafb;
+}
+
+/* Theme 3 - Colorful */
+.theme3 .navLink {
+  color: white;
+  font-family: 'Pacifico', cursive;
+  font-size: 14px;
+}
+
+.theme3 .navLink:hover,
+.theme3 .navLink.active {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navigation {
+    gap: 15px;
+  }
+  
+  .navLink {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navigation {
+    gap: 10px;
+  }
+  
+  .navLink {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,138 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.headerContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.logo h1 {
+  font-size: 24px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.themeSelector {
+  position: relative;
+}
+
+.themeDropdown {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 160px;
+}
+
+.themeDropdown:focus {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* Theme 1 - Minimal */
+.theme1 {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.theme1 .logo h1 {
+  color: #1f2937;
+  font-family: 'Inter', sans-serif;
+}
+
+.theme1 .themeDropdown {
+  background: #f9fafb;
+  color: #1f2937;
+  border: 1px solid #d1d5db;
+}
+
+.theme1 .themeDropdown:hover {
+  background: #f3f4f6;
+}
+
+/* Theme 2 - Dark Pro */
+.theme2 {
+  background: #1f2937;
+  border-bottom: 1px solid #374151;
+}
+
+.theme2 .logo h1 {
+  color: #f9fafb;
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+}
+
+.theme2 .themeDropdown {
+  background: #374151;
+  color: #f9fafb;
+  border: 1px solid #4b5563;
+}
+
+.theme2 .themeDropdown:hover {
+  background: #4b5563;
+}
+
+/* Theme 3 - Colorful */
+.theme3 {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.theme3 .logo h1 {
+  color: white;
+  font-family: 'Pacifico', cursive;
+  font-weight: 400;
+}
+
+.theme3 .themeDropdown {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  font-family: 'Pacifico', cursive;
+}
+
+.theme3 .themeDropdown:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .headerContent {
+    flex-direction: column;
+    height: auto;
+    padding: 15px 20px;
+    gap: 15px;
+  }
+  
+  .header {
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .headerContent {
+    gap: 10px;
+  }
+  
+  .logo h1 {
+    font-size: 20px;
+  }
+  
+  .themeDropdown {
+    min-width: 140px;
+    font-size: 12px;
+  }
+}
